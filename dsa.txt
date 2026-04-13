@@ -1,0 +1,16 @@
+1.What is an array?
+    “An array is a data structure used to store multiple elements in a single variable, 
+    where elements are stored in a sequential order and can be accessed using an index.”
+    ex: let array = [1,2,4,5];
+
+2.How does Two Sum work? 
+    “Two Sum works by checking pairs of elements in the array to find two numbers whose sum equals the target. A brute-force approach uses nested loops, while an optimized approach uses a hash map to reduce time complexity.”
+ 
+3.What is Hashmap ?
+    “A HashMap is a data structure that stores key-value pairs and allows fast lookup, insertion, and deletion, usually in constant time O(1). In JavaScript, it can be implemented using objects or Map.”
+  
+4.Why is HashMap faster than array? 
+    “HashMap is faster because it allows direct access to values using keys in constant time O(1), whereas in an array we may need to iterate through elements to find a value, which takes O(n) time.”
+    
+5.In Two Sum, what do we store in map? 
+    “In Two Sum, we store each array element as the key and its index as the value in the map.”
